@@ -1,6 +1,6 @@
 # 🏠 From template to first release
 
-> **Guide, not policy:** [docs/README.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/docs/README.md) is authoritative.
+> **Guide, not policy:** [docs/README.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/README.md) is authoritative.
 
 This guide is for a maintainer creating a **new** Excel/VBA repository. Work through
 the numbered journey in the sidebar. It explains what to do and where the precise
@@ -55,4 +55,4 @@ template-maintenance source rather than inheriting a second documentation system
 [Home](Home) · [Next](Choose-a-profile)
 
 ---
-Published from [be7cd4f7a540ed13c7e4c73deb21ec438b83d225](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/docs/wiki/Home.md).
+Published from [f01f3ab253d3b636e6d80c2345d9f5c07f61567b](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/wiki/Home.md).

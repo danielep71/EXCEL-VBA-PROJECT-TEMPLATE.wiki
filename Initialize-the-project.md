@@ -1,9 +1,9 @@
 # 🚀 Initialize the project
 
-> **Guide, not policy:** [docs/INITIALIZATION.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/docs/INITIALIZATION.md) is authoritative.
+> **Guide, not policy:** [docs/INITIALIZATION.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/INITIALIZATION.md) is authoritative.
 
 **Working directory:** the clean root of the newly created repository.
-The [initialization authority](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/docs/INITIALIZATION.md) defines the complete token
+The [initialization authority](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/INITIALIZATION.md) defines the complete token
 catalogue, optional values and manual fallback.
 
 ## 1. Prepare values
@@ -91,4 +91,4 @@ is intentionally removed from the generated repository.
 [Home](Home) · [Previous](Create-the-repository) · [Next](Configure-GitHub)
 
 ---
-Published from [be7cd4f7a540ed13c7e4c73deb21ec438b83d225](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/docs/wiki/Initialize-the-project.md).
+Published from [f01f3ab253d3b636e6d80c2345d9f5c07f61567b](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/wiki/Initialize-the-project.md).

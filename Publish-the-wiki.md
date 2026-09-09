@@ -1,6 +1,6 @@
 # 📤 Publish and maintain this wiki
 
-> **Guide, not policy:** [Wiki Publication](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/docs/WIKI_PUBLICATION.md) is authoritative.
+> **Guide, not policy:** [Wiki Publication](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/WIKI_PUBLICATION.md) is authoritative.
 
 This page is for the template maintainer. New generated projects deliberately
 remove this wiki source, catalogue, tooling and maintenance workflows. They
@@ -42,9 +42,13 @@ refuses an existing destination instead of overwriting earlier evidence.
 ## Publish and read back
 
 Follow the complete clone/copy/review/commit/push procedure in
-[Wiki Publication](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/docs/WIKI_PUBLICATION.md). Use the Wiki's existing default
+[Wiki Publication](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/WIKI_PUBLICATION.md). Use the Wiki's existing default
 branch and an authorized Git login. Review existing material before replacing
 it; never force-push a documentation history.
+
+Copy `Wiki-Source.json` alongside `Home.md` and the other Markdown files.
+Selecting only Markdown files leaves out the source manifest and fails the
+publication check even when every visible page is correct.
 
 Fetch a fresh Wiki clone, then compare it from the same source checkout:
 
@@ -75,4 +79,4 @@ edition is not a claim that the v1.2.0 release has already shipped.
 [Home](Home) · [Previous](Glossary)
 
 ---
-Published from [be7cd4f7a540ed13c7e4c73deb21ec438b83d225](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/docs/wiki/Publish-the-wiki.md).
+Published from [f01f3ab253d3b636e6d80c2345d9f5c07f61567b](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/wiki/Publish-the-wiki.md).

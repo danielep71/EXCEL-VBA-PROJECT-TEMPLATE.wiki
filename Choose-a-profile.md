@@ -1,6 +1,6 @@
 # 🧭 Choose a profile
 
-> **Guide, not policy:** [docs/REPOSITORY_STRUCTURE.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/docs/REPOSITORY_STRUCTURE.md) is authoritative.
+> **Guide, not policy:** [docs/REPOSITORY_STRUCTURE.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/REPOSITORY_STRUCTURE.md) is authoritative.
 
 Decide what the project owns before initializing. Initialization selects exactly
 one profile; it is not a command to rerun casually when the product changes.
@@ -47,4 +47,4 @@ release evidence and migration consequences together in a separate PR.
 [Home](Home) · [Previous](Home) · [Next](Create-the-repository)
 
 ---
-Published from [be7cd4f7a540ed13c7e4c73deb21ec438b83d225](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/docs/wiki/Choose-a-profile.md).
+Published from [f01f3ab253d3b636e6d80c2345d9f5c07f61567b](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/wiki/Choose-a-profile.md).

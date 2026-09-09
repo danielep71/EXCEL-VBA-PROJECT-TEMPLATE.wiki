@@ -1,6 +1,6 @@
 # 🛠️ Develop safely
 
-> **Guide, not policy:** [CONTRIBUTING.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/CONTRIBUTING.md) is authoritative.
+> **Guide, not policy:** [CONTRIBUTING.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/CONTRIBUTING.md) is authoritative.
 
 ## 1. Define the change before editing
 
@@ -25,12 +25,12 @@ reviewed; deleting it and leaving directory instructions fails the gate.
 
 ## 3. Keep exported source reviewable
 
-Use [VBA House Style](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/docs/VBA_HOUSE_STYLE.md): procedure contracts, inline variable
+Use [VBA House Style](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/VBA_HOUSE_STYLE.md): procedure contracts, inline variable
 annotations, comments below execution-phase banners and explicit cleanup intent.
 Preserve the first export attribute, encoding and CRLF working-tree endings.
 Keep `.frm` and `.frx` companions together; do not paste binary data into text.
 
-Follow [Installation](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/INSTALLATION.md) when replacing modules in a workbook.
+Follow [Installation](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/INSTALLATION.md) when replacing modules in a workbook.
 Remove/replace the old component deliberately so importing does not silently
 create a second suffixed module. Export the updated source back to its governed
 path and review the diff before committing.
@@ -59,4 +59,4 @@ merge changes the source SHA before any release certification.
 [Home](Home) · [Previous](Run-the-quality-gates) · [Next](Prepare-and-publish-a-release)
 
 ---
-Published from [be7cd4f7a540ed13c7e4c73deb21ec438b83d225](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/docs/wiki/Develop-safely.md).
+Published from [f01f3ab253d3b636e6d80c2345d9f5c07f61567b](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/wiki/Develop-safely.md).

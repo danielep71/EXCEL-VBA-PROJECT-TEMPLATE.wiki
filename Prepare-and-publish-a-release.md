@@ -1,10 +1,10 @@
 # 🚀 Prepare and publish a release
 
-> **Guide, not policy:** [RELEASING.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/RELEASING.md) is authoritative.
+> **Guide, not policy:** [RELEASING.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/RELEASING.md) is authoritative.
 
 **Working directory:** the project's clean repository root.
-[RELEASING.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/RELEASING.md) owns the sequence;
-[Release Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/docs/RELEASE_EVIDENCE.md) owns schemas and required checks.
+[RELEASING.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/RELEASING.md) owns the sequence;
+[Release Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/RELEASE_EVIDENCE.md) owns schemas and required checks.
 
 ## 1. Choose the version and freeze source
 
@@ -44,7 +44,7 @@ tests. Never hash a workbook and then edit it.
 ## 3. Prepare the external bundle
 
 Keep evidence outside the candidate tree. Start with the schema in
-[Release Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/docs/RELEASE_EVIDENCE.md) and populate every required check with
+[Release Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/RELEASE_EVIDENCE.md) and populate every required check with
 actual results, details and the same candidate SHA. Keep raw logs alongside it.
 An empty example `checks` object will fail; do not fill it with invented PASSes.
 
@@ -57,8 +57,8 @@ An empty example `checks` object will fail; do not fill it with invented PASSes.
 
 Libraries have no allowed binary asset globs in the baseline. UI/application
 profiles may release source-only, but still need their required assurance checks.
-See [Release Provenance](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/docs/RELEASE_PROVENANCE.md) and
-[Excel Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/docs/EXCEL_EVIDENCE.md) for the exact optional/required branches.
+See [Release Provenance](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/RELEASE_PROVENANCE.md) and
+[Excel Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/EXCEL_EVIDENCE.md) for the exact optional/required branches.
 
 ## 4. Validate, create the local tag, validate again
 
@@ -96,4 +96,4 @@ the documented patch-release recovery procedure.
 [Home](Home) · [Previous](Develop-safely) · [Next](File-and-directory-reference)
 
 ---
-Published from [be7cd4f7a540ed13c7e4c73deb21ec438b83d225](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/be7cd4f7a540ed13c7e4c73deb21ec438b83d225/docs/wiki/Prepare-and-publish-a-release.md).
+Published from [f01f3ab253d3b636e6d80c2345d9f5c07f61567b](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/wiki/Prepare-and-publish-a-release.md).
