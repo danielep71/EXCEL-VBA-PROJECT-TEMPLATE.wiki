@@ -1,6 +1,6 @@
 # 📤 Publish and maintain this wiki
 
-> **Guide, not policy:** [Wiki Publication](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/WIKI_PUBLICATION.md) is authoritative.
+> **Guide, not policy:** [Wiki Publication](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/WIKI_PUBLICATION.md) is authoritative.
 
 This page is for the template maintainer. New generated projects deliberately
 remove this wiki source, catalogue, tooling and maintenance workflows. They
@@ -42,7 +42,7 @@ refuses an existing destination instead of overwriting earlier evidence.
 ## Publish and read back
 
 Follow the complete clone/copy/review/commit/push procedure in
-[Wiki Publication](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/WIKI_PUBLICATION.md). Use the Wiki's existing default
+[Wiki Publication](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/WIKI_PUBLICATION.md). Use the Wiki's existing default
 branch and an authorized Git login. Review existing material before replacing
 it; never force-push a documentation history.
 
@@ -79,4 +79,4 @@ edition is not a claim that the v1.2.0 release has already shipped.
 [Home](Home) · [Previous](Glossary)
 
 ---
-Published from [f01f3ab253d3b636e6d80c2345d9f5c07f61567b](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/wiki/Publish-the-wiki.md).
+Published from [e1d16103fe98b0f8f71c1ad8a855e1372793a0f4](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/wiki/Publish-the-wiki.md).

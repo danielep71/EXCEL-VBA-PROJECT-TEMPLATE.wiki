@@ -1,6 +1,6 @@
 # ✅ Run the quality gates
 
-> **Guide, not policy:** [tools/README.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/tools/README.md) is authoritative.
+> **Guide, not policy:** [tools/README.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/tools/README.md) is authoritative.
 
 **Working directory:** initialized project root. Use its local operational tools.
 Stage intentional new files before tracked-file checks; otherwise those files
@@ -65,7 +65,7 @@ the supported contract needs them.
 The external-link workflow runs on its schedule or manual dispatch, not as a
 network dependency of PR validation. It reports inaccessible/transient targets
 separately from permanent failures under
-[Documentation Checks](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/DOCUMENTATION_CHECKS.md).
+[Documentation Checks](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/DOCUMENTATION_CHECKS.md).
 
 To run it deliberately from the project root, replace the UTC observation date:
 
@@ -81,4 +81,4 @@ according to their authority.
 [Home](Home) · [Previous](Configure-GitHub) · [Next](Develop-safely)
 
 ---
-Published from [f01f3ab253d3b636e6d80c2345d9f5c07f61567b](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/wiki/Run-the-quality-gates.md).
+Published from [e1d16103fe98b0f8f71c1ad8a855e1372793a0f4](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/wiki/Run-the-quality-gates.md).

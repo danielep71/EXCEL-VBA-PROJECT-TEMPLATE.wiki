@@ -1,6 +1,6 @@
 # 🌱 Create the repository
 
-> **Guide, not policy:** [docs/INITIALIZATION.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/INITIALIZATION.md) is authoritative.
+> **Guide, not policy:** [docs/INITIALIZATION.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/INITIALIZATION.md) is authoritative.
 
 ## 1. Confirm the starting edition
 
@@ -18,6 +18,13 @@ snapshot, but must label that departure from the live template path.
 Use **Use this template → Create a new repository**. Select the intended owner,
 choose a descriptive repository name and visibility, and leave **Include all
 branches** unchecked. Do not overwrite or repurpose an existing project.
+
+Before creating it, confirm that the target account/plan and chosen visibility
+expose repository rulesets if you intend to use the maintained provisioner. A
+private repository can return a platform-capability `403` for rulesets even when
+normal Git authentication works. If rulesets are unavailable, choose a supported
+visibility/plan or document a separately reviewed governance path before
+initialization; do not treat missing ruleset access as an empty ruleset state.
 
 GitHub copies files from the template; labels, rulesets, secrets, settings and
 the separate Wiki repository need their own setup. Template branches also have
@@ -48,6 +55,12 @@ If authentication is requested, sign in through Git's credential manager or the
 GitHub web interface. If Git or Python is not found, repair PATH and reopen the
 terminal before continuing.
 
+Provisioning API access is a separate prerequisite from clone/push
+authentication. Plan mode is GET-only, but authenticated API reads can still be
+required because anonymous public-repository metadata may omit merge-policy
+fields needed for deterministic planning. Resolve that read access before the
+live provisioning step rather than defaulting missing metadata.
+
 ## 4. Work on a setup branch
 
 ```bash
@@ -67,4 +80,4 @@ reason to copy isolated scripts from a newer branch.
 [Home](Home) · [Previous](Choose-a-profile) · [Next](Initialize-the-project)
 
 ---
-Published from [f01f3ab253d3b636e6d80c2345d9f5c07f61567b](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/f01f3ab253d3b636e6d80c2345d9f5c07f61567b/docs/wiki/Create-the-repository.md).
+Published from [e1d16103fe98b0f8f71c1ad8a855e1372793a0f4](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/wiki/Create-the-repository.md).
