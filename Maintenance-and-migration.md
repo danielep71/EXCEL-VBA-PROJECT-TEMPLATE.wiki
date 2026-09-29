@@ -1,6 +1,6 @@
 # 🔄 Maintenance and migration
 
-> **Guide, not policy:** [docs/TEMPLATE_CONTRACT.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/TEMPLATE_CONTRACT.md) is authoritative.
+> **Guide, not policy:** [docs/TEMPLATE_CONTRACT.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/TEMPLATE_CONTRACT.md) is authoritative.
 
 ## Distinguish three versions
 
@@ -11,7 +11,7 @@
 | Reusable workflow pin/interface | Reviewed orchestration revision and its callable interface |
 
 Changing one does not automatically migrate the others. Read
-[Template Contract](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/TEMPLATE_CONTRACT.md) before assigning a new adopted
+[Template Contract](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/TEMPLATE_CONTRACT.md) before assigning a new adopted
 baseline. Older adopters are evaluated against their recorded version.
 
 ## Upgrade deliberately
@@ -32,7 +32,7 @@ or replace a mature repository with a fresh template tree.
 ## Reusable workflow adoption
 
 Keeping the copied workflow is supported. If you adopt the optional reusable
-workflow, follow [Reusable Workflows](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/REUSABLE_WORKFLOWS.md), including its
+workflow, follow [Reusable Workflows](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/REUSABLE_WORKFLOWS.md), including its
 published full-SHA pin, permissions, expected profile, candidate output and
 required-check naming. A pinned provider selects orchestration; the caller's
 local scripts still run and need review. Never replace the full pin with a
@@ -40,7 +40,7 @@ floating branch or broad tag.
 
 ## Dependencies and drift
 
-Use [Dependency Updates](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/DEPENDENCY_UPDATES.md) for manual monitoring,
+Use [Dependency Updates](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/DEPENDENCY_UPDATES.md) for manual monitoring,
 provenance, compatibility review and rollback. Do not enable automatic merges
 as a shortcut around release evidence.
 
@@ -62,4 +62,4 @@ Use the final documentation audit to reconcile all links and terminology.
 [Home](Home) · [Previous](Workflow-and-tool-reference) · [Next](Troubleshooting)
 
 ---
-Published from [e1d16103fe98b0f8f71c1ad8a855e1372793a0f4](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/wiki/Maintenance-and-migration.md).
+Published from [ace95d07ea3861484ca04612f065f2fb4300dd88](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/wiki/Maintenance-and-migration.md).

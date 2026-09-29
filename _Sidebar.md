@@ -15,7 +15,7 @@
 - [12 · Glossary](Glossary)
 - [13 · Publish the wiki](Publish-the-wiki)
 
-> **Guide, not policy:** [Repository authorities](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/README.md) govern.
+> **Guide, not policy:** [Repository authorities](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/README.md) govern.
 
 ---
-Published from [e1d16103fe98b0f8f71c1ad8a855e1372793a0f4](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/wiki/_Sidebar.md).
+Published from [ace95d07ea3861484ca04612f065f2fb4300dd88](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/wiki/_Sidebar.md).

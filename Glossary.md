@@ -1,6 +1,6 @@
 # 📖 Glossary
 
-> **Guide, not policy:** [docs/README.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/README.md) is authoritative.
+> **Guide, not policy:** [docs/README.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/README.md) is authoritative.
 
 | Term | Meaning |
 | --- | --- |
@@ -35,4 +35,4 @@
 [Home](Home) · [Previous](Troubleshooting) · [Next](Publish-the-wiki)
 
 ---
-Published from [e1d16103fe98b0f8f71c1ad8a855e1372793a0f4](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/wiki/Glossary.md).
+Published from [ace95d07ea3861484ca04612f065f2fb4300dd88](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/wiki/Glossary.md).

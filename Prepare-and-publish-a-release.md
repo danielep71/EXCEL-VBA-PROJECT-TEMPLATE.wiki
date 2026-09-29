@@ -1,17 +1,19 @@
 # 🚀 Prepare and publish a release
 
-> **Guide, not policy:** [RELEASING.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/RELEASING.md) is authoritative.
+> **Guide, not policy:** [RELEASING.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/RELEASING.md) is authoritative.
 
 **Working directory:** the project's clean repository root.
-[RELEASING.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/RELEASING.md) owns the sequence;
-[Release Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/RELEASE_EVIDENCE.md) owns schemas and required checks.
+[RELEASING.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/RELEASING.md) owns the sequence;
+[Release Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/RELEASE_EVIDENCE.md) owns schemas and required checks.
 
 ## 1. Choose the version and freeze source
 
 Replace the initializer's `0.0.0` sentinel with the intended nonzero version.
 Move the relevant Unreleased changes into a dated release section and update
-comparison links. The first release has no previous-tag diff; review the complete
-initial project tree instead.
+comparison links. Use the date on which that reviewed release section is
+**cut/frozen for the candidate**. The changelog date is not required to equal the
+later tag-creation or GitHub Release publication date. The first release has no
+previous-tag diff; review the complete initial project tree instead.
 
 Merge the release changes through the protected process. If that merge changes
 the candidate SHA, certify the merged commit before tagging. From the exact
@@ -29,6 +31,9 @@ python tools/check_release_semantics.py --root .
 ```
 
 Stop on a dirty tree, a sentinel version, failed gates or an unreviewed delta.
+The release-semantic gate verifies Gregorian cut/freeze dates and rejects a
+newer release whose cut/freeze date moves backward relative to an older release;
+same-day releases remain valid.
 
 ## 2. Collect actual evidence
 
@@ -44,7 +49,7 @@ tests. Never hash a workbook and then edit it.
 ## 3. Prepare the external bundle
 
 Keep evidence outside the candidate tree. Start with the schema in
-[Release Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/RELEASE_EVIDENCE.md) and populate every required check with
+[Release Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/RELEASE_EVIDENCE.md) and populate every required check with
 actual results, details and the same candidate SHA. Keep raw logs alongside it.
 An empty example `checks` object will fail; do not fill it with invented PASSes.
 
@@ -57,8 +62,8 @@ An empty example `checks` object will fail; do not fill it with invented PASSes.
 
 Libraries have no allowed binary asset globs in the baseline. UI/application
 profiles may release source-only, but still need their required assurance checks.
-See [Release Provenance](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/RELEASE_PROVENANCE.md) and
-[Excel Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/EXCEL_EVIDENCE.md) for the exact optional/required branches.
+See [Release Provenance](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/RELEASE_PROVENANCE.md) and
+[Excel Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/EXCEL_EVIDENCE.md) for the exact optional/required branches.
 
 ## 4. Validate, create the local tag, validate again
 
@@ -84,7 +89,9 @@ git push origin "refs/tags/${release_tag}"
 In GitHub Releases, draft the release from that existing tag. Summarize behavior,
 installation, compatibility, supported environments and known limitations.
 Upload the tested assets, checksums and retained evidence as appropriate, then
-publish. Do not let the release form create a different tag target.
+publish. Do not let the release form create a different tag target, and do not
+rewrite the changelog date merely because publication occurs later than the
+release-section cut/freeze date.
 
 Download the published assets, compare hashes, verify the tag target and follow
 installation in a clean environment. For source-only releases, inspect the source
@@ -96,4 +103,4 @@ the documented patch-release recovery procedure.
 [Home](Home) · [Previous](Develop-safely) · [Next](File-and-directory-reference)
 
 ---
-Published from [e1d16103fe98b0f8f71c1ad8a855e1372793a0f4](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/wiki/Prepare-and-publish-a-release.md).
+Published from [ace95d07ea3861484ca04612f065f2fb4300dd88](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/wiki/Prepare-and-publish-a-release.md).

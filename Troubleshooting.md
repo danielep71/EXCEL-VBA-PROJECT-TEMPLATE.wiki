@@ -1,6 +1,6 @@
 # 🧯 Troubleshooting
 
-> **Guide, not policy:** [docs/README.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/README.md) is authoritative.
+> **Guide, not policy:** [docs/README.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/README.md) is authoritative.
 
 Work from the first diagnostic and retain the exact command, source SHA and
 sanitized output. Do not fix a failure by weakening an unrelated gate.
@@ -39,10 +39,10 @@ Use the appropriate bug, feature or documentation form. Include the repository,
 profile, source revision, exact non-secret command, expected/actual result and
 relevant environment. Redact private workbook data, credentials and personal
 paths. Security issues go through the private route in
-[SECURITY.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/SECURITY.md), not a public troubleshooting thread.
+[SECURITY.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/SECURITY.md), not a public troubleshooting thread.
 
 ---
 [Home](Home) · [Previous](Maintenance-and-migration) · [Next](Glossary)
 
 ---
-Published from [e1d16103fe98b0f8f71c1ad8a855e1372793a0f4](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/e1d16103fe98b0f8f71c1ad8a855e1372793a0f4/docs/wiki/Troubleshooting.md).
+Published from [ace95d07ea3861484ca04612f065f2fb4300dd88](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/wiki/Troubleshooting.md).
