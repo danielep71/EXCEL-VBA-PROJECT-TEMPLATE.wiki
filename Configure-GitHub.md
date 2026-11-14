@@ -1,6 +1,6 @@
 # ⚙️ Configure GitHub
 
-> **Guide, not policy:** [docs/POST_CREATION_CHECKLIST.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/POST_CREATION_CHECKLIST.md) is authoritative.
+> **Guide, not policy:** [docs/POST_CREATION_CHECKLIST.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/POST_CREATION_CHECKLIST.md) is authoritative.
 
 **Prerequisite:** initialized source is reviewed, merged and available at an
 exact default-branch SHA. Source initialization changes files; it does not prove
@@ -18,7 +18,7 @@ the overlay or reviewed pruning policy before running it.
 ## 2. Choose the setup path
 
 For a guided manual setup, follow each checkbox in
-[Post-Creation Checklist](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/POST_CREATION_CHECKLIST.md) in the new repository.
+[Post-Creation Checklist](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/POST_CREATION_CHECKLIST.md) in the new repository.
 
 For the guarded provisioner, first untick **Wikis** and **Projects** under
 **Settings → General → Features** in the new repository. GitHub enables both on
@@ -48,7 +48,7 @@ python tools/provision_repository.py --repository OWNER/NEW-REPOSITORY --profile
 
 Use fresh evidence filenames, store no token in them, and stop on any failure.
 A changed plan digest requires another review. Partial changes are not rolled
-back automatically. [Provisioning](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/PROVISIONING.md) owns the exact supported
+back automatically. [Provisioning](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/PROVISIONING.md) owns the exact supported
 operations, permissions and recovery behavior.
 
 ## 3. Complete the live checklist
@@ -78,4 +78,4 @@ manual checks before calling setup complete.
 [Home](Home) · [Previous](Initialize-the-project) · [Next](Run-the-quality-gates)
 
 ---
-Published from [822d8eb24f2114420521f0abf093fbcde3c11eb8](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/wiki/Configure-GitHub.md).
+Published from [4cd87b27626121f7e5ef91776e8c30dcd9a00ea0](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/wiki/Configure-GitHub.md).

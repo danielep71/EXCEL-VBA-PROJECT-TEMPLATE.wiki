@@ -1,6 +1,6 @@
 # 🧯 Troubleshooting
 
-> **Guide, not policy:** [docs/README.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/README.md) is authoritative.
+> **Guide, not policy:** [docs/README.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/README.md) is authoritative.
 
 Work from the first diagnostic and retain the exact command, source SHA and
 sanitized output. Do not fix a failure by weakening an unrelated gate.
@@ -13,7 +13,7 @@ sanitized output. Do not fix a failure by weakening an unrelated gate.
 | Dirty-tree initialization refusal | Review changes; commit intended setup inputs or use a fresh clean checkout; do not discard unrelated work |
 | Unknown/missing/unused substitution | Compare the exact catalogue and argument categories in Initialization |
 | Second initialization fails | Use identical recorded inputs from a clean committed tree; different inputs are not an upgrade |
-| Expected maintenance tools disappeared | Check X entries in the inventory, or the minimal-tier removal list in [Initialization](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/INITIALIZATION.md#governance-tiers): template-only and tier removal is intentional |
+| Expected maintenance tools disappeared | Check X entries in the inventory, or the minimal-tier removal list in [Initialization](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/INITIALIZATION.md#governance-tiers): template-only and tier removal is intentional |
 | A documented tool is missing in a minimal project | The minimal tier keeps only the integrity, public-API, jump and release-semantics gates; adopt the rest with `--upgrade-tier full` |
 | `--upgrade-tier full` exits 2 | A file has an adopter change that overlaps a tier difference; resolve the named conflicts and rerun the dry run |
 | First *Static repository checks* run on a new copy fails at *Validate release semantics* | Expected before initialization: the template's history policy names commits the copy lacks; judge the initialized setup branch |
@@ -43,10 +43,10 @@ Use the appropriate bug, feature or documentation form. Include the repository,
 profile, source revision, exact non-secret command, expected/actual result and
 relevant environment. Redact private workbook data, credentials and personal
 paths. Security issues go through the private route in
-[SECURITY.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/SECURITY.md), not a public troubleshooting thread.
+[SECURITY.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/SECURITY.md), not a public troubleshooting thread.
 
 ---
 [Home](Home) · [Previous](Maintenance-and-migration) · [Next](Glossary)
 
 ---
-Published from [822d8eb24f2114420521f0abf093fbcde3c11eb8](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/wiki/Troubleshooting.md).
+Published from [4cd87b27626121f7e5ef91776e8c30dcd9a00ea0](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/wiki/Troubleshooting.md).

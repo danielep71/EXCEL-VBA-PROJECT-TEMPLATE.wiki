@@ -1,6 +1,6 @@
 # ⚙️ Workflow and tool reference
 
-> **Guide, not policy:** [tools/README.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/tools/README.md) is authoritative.
+> **Guide, not policy:** [tools/README.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/tools/README.md) is authoritative.
 
 The file inventory gives every configuration and script its purpose, owner,
 lifecycle and safe-edit rules. This page explains how the automation fits
@@ -83,4 +83,4 @@ not ordinary troubleshooting.
 [Home](Home) · [Previous](File-and-directory-reference) · [Next](Maintenance-and-migration)
 
 ---
-Published from [822d8eb24f2114420521f0abf093fbcde3c11eb8](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/wiki/Workflow-and-tool-reference.md).
+Published from [4cd87b27626121f7e5ef91776e8c30dcd9a00ea0](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/wiki/Workflow-and-tool-reference.md).

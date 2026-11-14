@@ -1,6 +1,6 @@
 # 📤 Publish and maintain this wiki
 
-> **Guide, not policy:** [Wiki Publication](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/WIKI_PUBLICATION.md) is authoritative.
+> **Guide, not policy:** [Wiki Publication](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/WIKI_PUBLICATION.md) is authoritative.
 
 This page is for the template maintainer. New generated projects deliberately
 remove this wiki source, catalogue, tooling and maintenance workflows. They
@@ -29,7 +29,7 @@ for the hosted results. The inventory uses the actual initializer to classify
 profile transformations. It is not a manually guessed list of copied files.
 On a branch that carries `maintenance.yml`, the hosted
 `regenerate-wiki-reference` task does the same refresh and commits it; see
-[checker development](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/CHECKER_DEVELOPMENT.md).
+[checker development](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/CHECKER_DEVELOPMENT.md).
 
 ## Export the reviewed revision
 
@@ -46,7 +46,7 @@ refuses an existing destination instead of overwriting earlier evidence.
 ## Publish and read back
 
 Follow the complete clone/copy/review/commit/push procedure in
-[Wiki Publication](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/WIKI_PUBLICATION.md). Use the Wiki's existing default
+[Wiki Publication](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/WIKI_PUBLICATION.md). Use the Wiki's existing default
 branch and an authorized Git login. Review existing material before replacing
 it; never force-push a documentation history.
 
@@ -76,7 +76,7 @@ the recorded source). Being ahead of the published source between releases is
 normal and only raises a notice; republish before each release. Fix sources
 through review and republish the complete bundle. For a historical
 publication, check out its recorded source first. The
-[publication authority](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/WIKI_PUBLICATION.md) owns the full table.
+[publication authority](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/WIKI_PUBLICATION.md) owns the full table.
 
 ## Complete acceptance
 
@@ -89,4 +89,4 @@ edition is not a claim that the release it documents has already shipped.
 [Home](Home) · [Previous](Glossary)
 
 ---
-Published from [822d8eb24f2114420521f0abf093fbcde3c11eb8](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/wiki/Publish-the-wiki.md).
+Published from [4cd87b27626121f7e5ef91776e8c30dcd9a00ea0](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/wiki/Publish-the-wiki.md).

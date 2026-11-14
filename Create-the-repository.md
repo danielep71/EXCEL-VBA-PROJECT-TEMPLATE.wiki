@@ -1,6 +1,6 @@
 # 🌱 Create the repository
 
-> **Guide, not policy:** [docs/INITIALIZATION.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/INITIALIZATION.md) is authoritative.
+> **Guide, not policy:** [docs/INITIALIZATION.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/INITIALIZATION.md) is authoritative.
 
 ## 1. Confirm the starting edition
 
@@ -88,4 +88,4 @@ reason to copy isolated scripts from a newer branch.
 [Home](Home) · [Previous](Choose-a-profile) · [Next](Initialize-the-project)
 
 ---
-Published from [822d8eb24f2114420521f0abf093fbcde3c11eb8](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/wiki/Create-the-repository.md).
+Published from [4cd87b27626121f7e5ef91776e8c30dcd9a00ea0](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/wiki/Create-the-repository.md).

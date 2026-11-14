@@ -1,22 +1,22 @@
 {
   "pages": {
-    "Choose-a-profile.md": "17d9b9450c8a4ffbcf53d90e450823ca42c3188dcbc18596d3bc7cdd93cccc1c",
-    "Configure-GitHub.md": "303ddb6c503d568da55f563066f8cc18a72b4c51fbba6772ae3639678adc4bd1",
-    "Create-the-repository.md": "592436e51e405472cc4337c9d553f422d14be0dbeb49f47fa31bb8a7e739b344",
-    "Develop-safely.md": "f358f9cfce32f92262dc1569dba5f0aa5cbeeb3e908d6d6aef6f4af6ff1bd74e",
-    "File-and-directory-reference.md": "9165d6a42847c3090ff9fc60f70b4e04ec4f129a5b32163a89267a7e172c70e6",
-    "Glossary.md": "2884f05002df0d78eca775f209b5ae40dd349a558f10e6a732cdf083e0134b0b",
-    "Home.md": "dddb346bbe7ba50ce4f77ccfe477b17ef085257616006ae8ee46515218d4d735",
-    "Initialize-the-project.md": "a4e03b12a08d82d88b8e73385a7586ded68fd3a854479be6d030ef4e8e31af7f",
-    "Maintenance-and-migration.md": "272e1e99efdfe77d956bbfef41258a1277d2e9530a0a37eb1c6f64a8c50dd8f4",
-    "Prepare-and-publish-a-release.md": "19746588c2141f97eb7d2070e138877eb432f8560fd16d30a8acd94fd7395d52",
-    "Publish-the-wiki.md": "ee42cdce828272e7ba3434b2105a6b85a9525f1380bb2480d8c2505c4141a274",
-    "Run-the-quality-gates.md": "c2ab67f582a909f6a87c7b949d896a94a26202d80d8b1f499b332caf32c5a7e0",
-    "Troubleshooting.md": "9eb1d928df1fb04c0d7f4bde1fb1857ee893475bb8ee1ea55e24b3ea50bb9444",
-    "Workflow-and-tool-reference.md": "be19bb62a1c6fffcd4b14ff843acdd53606050505064b54e0a5f20ed76496c1d",
-    "_Sidebar.md": "196f27e17d1049479cef345031945f74bff98d1ea6978dba00df900d66cbc523"
+    "Choose-a-profile.md": "dd09999e083375f07beec195bb6a0d979a88531d0f2c0c7e888f414089d1b1e9",
+    "Configure-GitHub.md": "409b92a3a93d89147e5d0cf3c981c3a536b0daae785520881befb0cdb189291c",
+    "Create-the-repository.md": "f065ef496b1c66e6982748bbaf41eabf5e30d7806f1027ac198cbf6ac44f5b5b",
+    "Develop-safely.md": "5990126216161f8d6f19ada941655ac1b64e6140ec58d8830e6b05e4b20b8c25",
+    "File-and-directory-reference.md": "830caea960f58223663d797c41bc144f8dfd3d9d6d406a2f22f0635aec67a58f",
+    "Glossary.md": "01bde95371a2bf8e973578de917a1653219f2bcdcfc30feadee816b63a6892be",
+    "Home.md": "16d179c8d772b2590e7835fd8325a85641d9716c09e1d2f69116f25254561589",
+    "Initialize-the-project.md": "df263531d344c6c7613227f2dc9b29ae9d50605b7ebe7eca112abe02f14d0467",
+    "Maintenance-and-migration.md": "d6b281e9d05f37a2d9a9834487655be00e21a95639ead02de6b99271cbe7b33e",
+    "Prepare-and-publish-a-release.md": "9a64e286c6c3dbd8a3bb93e35a2c4e00d02463e65265ad3b00492f83002a69ee",
+    "Publish-the-wiki.md": "2cc6ed4cb2d603bb4986a6ff907f1f31f41c1a71c395aecb3f2ccb88526c5d14",
+    "Run-the-quality-gates.md": "4242fb10de3abfcbff54f698bb0a569aea2a11c668e7cc8337f466c4fc3e746c",
+    "Troubleshooting.md": "8e83101eecd1a9afa735a9dbdc41f824c7754b092c5af7aac546811c3f168633",
+    "Workflow-and-tool-reference.md": "64de98401bb7ddb7611d4658d3b293ad7fc3ac2c28b1160e989090bcb23959e6",
+    "_Sidebar.md": "6491b795c812880c3349cad2ea1d2a2344339596beb4b360f6c1b57b8474e602"
   },
   "repository": "danielep71/EXCEL-VBA-PROJECT-TEMPLATE",
   "schema_version": 1,
-  "source_sha": "822d8eb24f2114420521f0abf093fbcde3c11eb8"
+  "source_sha": "4cd87b27626121f7e5ef91776e8c30dcd9a00ea0"
 }

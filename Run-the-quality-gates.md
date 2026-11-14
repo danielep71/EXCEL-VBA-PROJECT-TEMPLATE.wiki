@@ -1,6 +1,6 @@
 # ✅ Run the quality gates
 
-> **Guide, not policy:** [tools/README.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/tools/README.md) is authoritative.
+> **Guide, not policy:** [tools/README.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/tools/README.md) is authoritative.
 
 **Working directory:** initialized project root. Use its local operational tools.
 Stage intentional new files before tracked-file checks; otherwise those files
@@ -8,7 +8,7 @@ may be absent from the inspected inventory. Review the staged set first.
 
 ## 1. Validate source contracts
 
-Every project, in either [governance tier](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/INITIALIZATION.md#governance-tiers),
+Every project, in either [governance tier](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/INITIALIZATION.md#governance-tiers),
 has these gates:
 
 ```bash
@@ -73,7 +73,7 @@ the full output. Static checks do not execute Office.
 Every profile also keeps its reference suite: run
 `TextTests.RunTextTests` (library), `ProgressTests.RunProgressTests`
 (ui-component) or `LifecycleTests.RunLifecycleTests` (application); expected
-counts are in [tests/README.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/tests/README.md). A UI component or
+counts are in [tests/README.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/tests/README.md). A UI component or
 application needs its profile-specific lifecycle and state evidence as well. Add numerical, performance or other specialist checks when
 the supported contract needs them.
 
@@ -82,7 +82,7 @@ the supported contract needs them.
 This step applies to the full tier. The external-link workflow runs on its schedule or manual dispatch, not as a
 network dependency of PR validation. It reports inaccessible/transient targets
 separately from permanent failures under
-[Documentation Checks](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/DOCUMENTATION_CHECKS.md).
+[Documentation Checks](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/DOCUMENTATION_CHECKS.md).
 
 To run it deliberately from the project root, replace the UTC observation date:
 
@@ -100,4 +100,4 @@ according to their authority.
 [Home](Home) · [Previous](Configure-GitHub) · [Next](Develop-safely)
 
 ---
-Published from [822d8eb24f2114420521f0abf093fbcde3c11eb8](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/wiki/Run-the-quality-gates.md).
+Published from [4cd87b27626121f7e5ef91776e8c30dcd9a00ea0](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/wiki/Run-the-quality-gates.md).

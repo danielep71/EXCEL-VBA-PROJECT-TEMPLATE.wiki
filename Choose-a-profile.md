@@ -1,6 +1,6 @@
 # 🧭 Choose a profile
 
-> **Guide, not policy:** [docs/REPOSITORY_STRUCTURE.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/REPOSITORY_STRUCTURE.md) is authoritative.
+> **Guide, not policy:** [docs/REPOSITORY_STRUCTURE.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/REPOSITORY_STRUCTURE.md) is authoritative.
 
 Decide what the project owns before initializing. Initialization selects exactly
 one profile; it is not a command to rerun casually when the product changes.
@@ -51,7 +51,7 @@ provenance, Excel host evidence, documentation and link checks, label
 automation, Scorecard and release closeout. `minimal` keeps the integrity,
 public-API, jump and release-semantics gates with *Static repository checks* and
 CodeQL. A minimal project can later move to full in place; there is no way back
-from full to minimal. See [governance tiers](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/INITIALIZATION.md#governance-tiers).
+from full to minimal. See [governance tiers](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/INITIALIZATION.md#governance-tiers).
 
 ## Record the decision
 
@@ -67,4 +67,4 @@ release evidence and migration consequences together in a separate PR.
 [Home](Home) · [Previous](Home) · [Next](Create-the-repository)
 
 ---
-Published from [822d8eb24f2114420521f0abf093fbcde3c11eb8](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/wiki/Choose-a-profile.md).
+Published from [4cd87b27626121f7e5ef91776e8c30dcd9a00ea0](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/wiki/Choose-a-profile.md).

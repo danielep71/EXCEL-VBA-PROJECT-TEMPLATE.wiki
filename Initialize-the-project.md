@@ -1,14 +1,14 @@
 # 🚀 Initialize the project
 
-> **Guide, not policy:** [docs/INITIALIZATION.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/INITIALIZATION.md) is authoritative.
+> **Guide, not policy:** [docs/INITIALIZATION.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/INITIALIZATION.md) is authoritative.
 
 **Working directory:** the clean root of the newly created repository.
-The [initialization authority](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/INITIALIZATION.md) defines the complete token
+The [initialization authority](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/INITIALIZATION.md) defines the complete token
 catalogue, optional values and manual fallback.
 
 ## 1. Prepare values
 
-Choose the profile, the [governance tier](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/INITIALIZATION.md#governance-tiers)
+Choose the profile, the [governance tier](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/INITIALIZATION.md#governance-tiers)
 and seven required values. Use a real public project name,
 specific description, repository path and monitored security contact. The values
 are recorded in `.github/initialization.json`; they must not contain secrets.
@@ -101,4 +101,4 @@ is intentionally removed from the generated repository.
 [Home](Home) · [Previous](Create-the-repository) · [Next](Configure-GitHub)
 
 ---
-Published from [822d8eb24f2114420521f0abf093fbcde3c11eb8](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/wiki/Initialize-the-project.md).
+Published from [4cd87b27626121f7e5ef91776e8c30dcd9a00ea0](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/wiki/Initialize-the-project.md).

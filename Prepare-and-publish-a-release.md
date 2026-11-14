@@ -1,10 +1,10 @@
 # 🚀 Prepare and publish a release
 
-> **Guide, not policy:** [RELEASING.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/RELEASING.md) is authoritative.
+> **Guide, not policy:** [RELEASING.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/RELEASING.md) is authoritative.
 
 **Working directory:** the project's clean repository root.
-[RELEASING.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/RELEASING.md) owns the sequence;
-[Release Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/RELEASE_EVIDENCE.md) owns schemas and required checks.
+[RELEASING.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/RELEASING.md) owns the sequence;
+[Release Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/RELEASE_EVIDENCE.md) owns schemas and required checks.
 
 > **Governance tier:** this page follows the `full` tier. A `minimal` project
 > has no release policy, evidence bundle, `check_release.py` or closeout
@@ -54,7 +54,7 @@ tests. Never hash a workbook and then edit it.
 ## 3. Prepare the external bundle
 
 Keep evidence outside the candidate tree. Start with the schema in
-[Release Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/RELEASE_EVIDENCE.md) and populate every required check with
+[Release Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/RELEASE_EVIDENCE.md) and populate every required check with
 actual results, details and the same candidate SHA. Keep raw logs alongside it.
 An empty example `checks` object will fail; do not fill it with invented PASSes.
 
@@ -67,8 +67,8 @@ An empty example `checks` object will fail; do not fill it with invented PASSes.
 
 Libraries have no allowed binary asset globs in the baseline. UI/application
 profiles may release source-only, but still need their required assurance checks.
-See [Release Provenance](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/RELEASE_PROVENANCE.md) and
-[Excel Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/EXCEL_EVIDENCE.md) for the exact optional/required branches.
+See [Release Provenance](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/RELEASE_PROVENANCE.md) and
+[Excel Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/EXCEL_EVIDENCE.md) for the exact optional/required branches.
 
 ## 4. Validate, create the local tag, validate again
 
@@ -111,10 +111,10 @@ Close the release milestone, then run the **Release closeout** workflow with the
 tag, the certified candidate SHA and the milestone number. It changes nothing:
 it re-reads the published tag, tag CI, Release, assets, changelog links and
 milestone, and fails on any mismatch. Retain its evidence. See
-[Release closeout](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/RELEASE_CLOSEOUT.md) for every input.
+[Release closeout](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/RELEASE_CLOSEOUT.md) for every input.
 
 ---
 [Home](Home) · [Previous](Develop-safely) · [Next](File-and-directory-reference)
 
 ---
-Published from [822d8eb24f2114420521f0abf093fbcde3c11eb8](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/wiki/Prepare-and-publish-a-release.md).
+Published from [4cd87b27626121f7e5ef91776e8c30dcd9a00ea0](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/4cd87b27626121f7e5ef91776e8c30dcd9a00ea0/docs/wiki/Prepare-and-publish-a-release.md).
