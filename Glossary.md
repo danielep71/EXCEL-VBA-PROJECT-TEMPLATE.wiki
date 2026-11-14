@@ -1,6 +1,6 @@
 # 📖 Glossary
 
-> **Guide, not policy:** [docs/README.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/README.md) is authoritative.
+> **Guide, not policy:** [docs/README.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/README.md) is authoritative.
 
 | Term | Meaning |
 | --- | --- |
@@ -30,9 +30,12 @@
 | Source-only | Distribution without artificial binary assets; profile evidence still applies |
 | Template contract | Version of the reusable repository control baseline, independent of product version |
 | Normative authority | The single maintained document or configuration that owns a rule |
+| Governance tier | How much maintenance tooling a generated project keeps: `full` (default) or `minimal`; independent of the profile |
+| Reference component | A profile's worked core, facade, tests and example (Text, Progress or Lifecycle); its files are profile-owned paths that other profiles remove |
+| Version sentinel | `0.0.0` in `VERSION` after initialization: setup state, never a publishable version |
 
 ---
 [Home](Home) · [Previous](Troubleshooting) · [Next](Publish-the-wiki)
 
 ---
-Published from [ace95d07ea3861484ca04612f065f2fb4300dd88](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/wiki/Glossary.md).
+Published from [822d8eb24f2114420521f0abf093fbcde3c11eb8](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/wiki/Glossary.md).

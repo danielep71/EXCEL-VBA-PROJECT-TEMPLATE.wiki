@@ -1,6 +1,6 @@
 # 🌱 Create the repository
 
-> **Guide, not policy:** [docs/INITIALIZATION.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/INITIALIZATION.md) is authoritative.
+> **Guide, not policy:** [docs/INITIALIZATION.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/INITIALIZATION.md) is authoritative.
 
 ## 1. Confirm the starting edition
 
@@ -47,7 +47,15 @@ python --version
 ```
 
 Expected: the remote is your new repository, the default branch is as intended,
-and status prints nothing. Keep the starting SHA in your setup record outside
+and status prints nothing.
+
+The **Actions** tab shows a failed *Static repository checks* run. GitHub
+ran the copied workflows on the initial commit, which is still the uninitialized
+template copy. *Release semantics* fails because the copy still carries the
+template's own release-history policy, whose commits do not exist in the new
+single-commit history. This failure is expected; do not fix it by hand.
+Initialization removes that template-only file, and the first meaningful result
+is the run on your setup pull request. Keep the starting SHA in your setup record outside
 the checkout. Do not create a notes file inside the repository before the
 initializer's clean-tree check.
 
@@ -80,4 +88,4 @@ reason to copy isolated scripts from a newer branch.
 [Home](Home) · [Previous](Choose-a-profile) · [Next](Initialize-the-project)
 
 ---
-Published from [ace95d07ea3861484ca04612f065f2fb4300dd88](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/wiki/Create-the-repository.md).
+Published from [822d8eb24f2114420521f0abf093fbcde3c11eb8](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/wiki/Create-the-repository.md).

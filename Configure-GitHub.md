@@ -1,6 +1,6 @@
 # ⚙️ Configure GitHub
 
-> **Guide, not policy:** [docs/POST_CREATION_CHECKLIST.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/POST_CREATION_CHECKLIST.md) is authoritative.
+> **Guide, not policy:** [docs/POST_CREATION_CHECKLIST.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/POST_CREATION_CHECKLIST.md) is authoritative.
 
 **Prerequisite:** initialized source is reviewed, merged and available at an
 exact default-branch SHA. Source initialization changes files; it does not prove
@@ -11,15 +11,23 @@ that GitHub settings are correct.
 In the new repository, review `.github/provisioning-policy.json`,
 `.github/repository-profile.json` and `.github/labels.json`. Commit any intended
 policy change before planning. Keep selected domain overlays and local labels
-explicit. Routine label synchronization may prune unlisted labels; reconcile
+explicit. Routine label synchronization may prune unlisted labels that no issue
+or pull request carries, and stops without changes if one still does; reconcile
 the overlay or reviewed pruning policy before running it.
 
 ## 2. Choose the setup path
 
 For a guided manual setup, follow each checkbox in
-[Post-Creation Checklist](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/POST_CREATION_CHECKLIST.md) in the new repository.
+[Post-Creation Checklist](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/POST_CREATION_CHECKLIST.md) in the new repository.
 
-For the guarded provisioner, use a **separate template-maintenance checkout**.
+For the guarded provisioner, first untick **Wikis** and **Projects** under
+**Settings → General → Features** in the new repository. GitHub enables both on
+every new repository, the baseline policy disables both, and the provisioner never
+turns off an enabled feature without a recorded `feature:` exception. Skipping this
+makes the first plan stop with two blockers. Record an exception instead only when
+you deliberately want the provisioner to make that change.
+
+Then use a **separate template-maintenance checkout**.
 The tool is removed during project initialization. Replace the repository,
 profile and full initialized default-branch SHA:
 
@@ -40,7 +48,7 @@ python tools/provision_repository.py --repository OWNER/NEW-REPOSITORY --profile
 
 Use fresh evidence filenames, store no token in them, and stop on any failure.
 A changed plan digest requires another review. Partial changes are not rolled
-back automatically. [Provisioning](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/PROVISIONING.md) owns the exact supported
+back automatically. [Provisioning](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/PROVISIONING.md) owns the exact supported
 operations, permissions and recovery behavior.
 
 ## 3. Complete the live checklist
@@ -49,10 +57,10 @@ operations, permissions and recovery behavior.
 | --- | --- |
 | Identity and features | Check description, topics, Issues and the owner of every enabled feature |
 | Issue chooser | Open New issue; confirm three forms, no blank issues and private security routing |
-| Labels | Verify resolved names, colors and descriptions after trusted synchronization |
+| Labels | Verify resolved names, colors and descriptions after trusted synchronization (full tier) or manual setup (minimal tier) |
 | Default branch | Confirm the intended branch; source branch names alone do not set GitHub's default |
 | Merge policy | Review methods, manual merge, automatic branch deletion and message defaults |
-| Branch protection | Active PR requirement, strict `Repository integrity`, deletion/force-push protection, intended scope and no unintended bypass |
+| Branch protection | Active PR requirement, strict `Repository integrity` (or `<caller job> / Repository integrity` for a reusable-workflow caller), deletion/force-push protection, intended scope and no unintended bypass |
 | Version tags | Protect existing `v*` tags against update and deletion while allowing new tag creation |
 | Security | Enable private vulnerability reporting and check the monitored reporting route |
 | Wiki | Enable only with a maintainer and a version/drift procedure |
@@ -70,4 +78,4 @@ manual checks before calling setup complete.
 [Home](Home) · [Previous](Initialize-the-project) · [Next](Run-the-quality-gates)
 
 ---
-Published from [ace95d07ea3861484ca04612f065f2fb4300dd88](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/wiki/Configure-GitHub.md).
+Published from [822d8eb24f2114420521f0abf093fbcde3c11eb8](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/wiki/Configure-GitHub.md).

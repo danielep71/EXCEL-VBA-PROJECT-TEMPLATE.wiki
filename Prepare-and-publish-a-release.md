@@ -1,10 +1,15 @@
 # 🚀 Prepare and publish a release
 
-> **Guide, not policy:** [RELEASING.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/RELEASING.md) is authoritative.
+> **Guide, not policy:** [RELEASING.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/RELEASING.md) is authoritative.
 
 **Working directory:** the project's clean repository root.
-[RELEASING.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/RELEASING.md) owns the sequence;
-[Release Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/RELEASE_EVIDENCE.md) owns schemas and required checks.
+[RELEASING.md](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/RELEASING.md) owns the sequence;
+[Release Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/RELEASE_EVIDENCE.md) owns schemas and required checks.
+
+> **Governance tier:** this page follows the `full` tier. A `minimal` project
+> has no release policy, evidence bundle, `check_release.py` or closeout
+> workflow; its own `RELEASING.md` gives the shorter sequence (release
+> semantics, integrity, public-API and jump gates, annotated tag).
 
 ## 1. Choose the version and freeze source
 
@@ -49,7 +54,7 @@ tests. Never hash a workbook and then edit it.
 ## 3. Prepare the external bundle
 
 Keep evidence outside the candidate tree. Start with the schema in
-[Release Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/RELEASE_EVIDENCE.md) and populate every required check with
+[Release Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/RELEASE_EVIDENCE.md) and populate every required check with
 actual results, details and the same candidate SHA. Keep raw logs alongside it.
 An empty example `checks` object will fail; do not fill it with invented PASSes.
 
@@ -62,8 +67,8 @@ An empty example `checks` object will fail; do not fill it with invented PASSes.
 
 Libraries have no allowed binary asset globs in the baseline. UI/application
 profiles may release source-only, but still need their required assurance checks.
-See [Release Provenance](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/RELEASE_PROVENANCE.md) and
-[Excel Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/EXCEL_EVIDENCE.md) for the exact optional/required branches.
+See [Release Provenance](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/RELEASE_PROVENANCE.md) and
+[Excel Evidence](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/EXCEL_EVIDENCE.md) for the exact optional/required branches.
 
 ## 4. Validate, create the local tag, validate again
 
@@ -71,12 +76,13 @@ This is the source-only command. Add the asset/provenance/signature/Excel flags
 from the authorities when that branch applies:
 
 ```bash
-python tools/check_release.py --root . --tag "$release_tag" --candidate-sha "$candidate_sha" --evidence ../release-evidence.json
-git tag -a "$release_tag" "$candidate_sha" -m "Release ${release_version}"
+python tools/check_release.py --root . --tag "$release_tag" --candidate-sha "$candidate_sha" --evidence ../release-evidence.json --output test-results/release-integrity.json --summary test-results/release-integrity.md
+git tag -a "$release_tag" "$candidate_sha" -m "PROJECT_NAME ${release_version}"
 python tools/check_release.py --root . --tag "$release_tag" --candidate-sha "$candidate_sha" --evidence ../release-evidence.json --require-tag-ref
 ```
 
-Run each line only if the preceding line passed. The second check verifies the
+Replace `PROJECT_NAME` in the tag message with the project's name, as the
+authority's command does. Run each line only if the preceding line passed. The second check verifies the
 annotated tag and target. If it fails, do not push. Repair the unpublished
 candidate through review and regenerate affected evidence.
 
@@ -99,8 +105,16 @@ archive and its expected files. Record the result before announcing availability
 Never move a public tag or silently replace an asset to hide a defect; follow
 the documented patch-release recovery procedure.
 
+## 6. Close out
+
+Close the release milestone, then run the **Release closeout** workflow with the
+tag, the certified candidate SHA and the milestone number. It changes nothing:
+it re-reads the published tag, tag CI, Release, assets, changelog links and
+milestone, and fails on any mismatch. Retain its evidence. See
+[Release closeout](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/RELEASE_CLOSEOUT.md) for every input.
+
 ---
 [Home](Home) · [Previous](Develop-safely) · [Next](File-and-directory-reference)
 
 ---
-Published from [ace95d07ea3861484ca04612f065f2fb4300dd88](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/ace95d07ea3861484ca04612f065f2fb4300dd88/docs/wiki/Prepare-and-publish-a-release.md).
+Published from [822d8eb24f2114420521f0abf093fbcde3c11eb8](https://github.com/danielep71/EXCEL-VBA-PROJECT-TEMPLATE/blob/822d8eb24f2114420521f0abf093fbcde3c11eb8/docs/wiki/Prepare-and-publish-a-release.md).
